@@ -32,19 +32,17 @@ int main(int argc, char **argv)
     memset(fullname, 0, sizeof(fullname));
 
     char *firstname = fullname;
-    char *lastname  = fullname + 0x28;
+    char *lastname  = fullname + 40;
 
-    strncpy(firstname, argv[1], 0x28);
-    strncpy(lastname,  argv[2], 0x20);
+    strncpy(firstname, argv[1], 40);
+    strncpy(lastname,  argv[2], 32);
 
     char *lang_env = getenv("LANG");
     if (lang_env != NULL) {
-        if (memcmp(lang_env, "fi", 2) == 0) {
+        if (memcmp(lang_env, "fi", 2) == 0)
             language = 1;
-        }
-        else if (memcmp(lang_env, "nl", 2) == 0) {
+        else if (memcmp(lang_env, "nl", 2) == 0)
             language = 2;
-        }
     }
 
     greetuser(fullname);
