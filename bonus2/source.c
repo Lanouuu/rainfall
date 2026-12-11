@@ -8,15 +8,12 @@ void greetuser(const char *fullname)
 {
     char greeting[76];
 
-    if (language == 1) {
+    if (language == 1)
         strcpy(greeting, "Hyvää päivää ");
-    }
-    else if (language == 2) {
+    else if (language == 2) 
         strcpy(greeting, "Goedemiddag! ");
-    }
-    else {
+    else
         strcpy(greeting, "Hello ");
-    }
 
     strcat(greeting, fullname);
     puts(greeting);
@@ -24,9 +21,8 @@ void greetuser(const char *fullname)
 
 int main(int argc, char **argv)
 {
-    if (argc != 3) {
+    if (argc != 3)
         return 1;
-    }
 
     char fullname[0x4c];
     memset(fullname, 0, sizeof(fullname));
